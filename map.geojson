@@ -1,0 +1,93 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "Rumah Makan Cikole"
+      },
+      "geometry": {
+        "coordinates": [
+          106.93238622102064,
+          -6.917697823453736
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "Rumah Makan Bunda"
+      },
+      "geometry": {
+        "coordinates": [
+          106.93242517870141,
+          -6.915734403437256
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "Rumah Makan Ibu Bunut"
+      },
+      "geometry": {
+        "coordinates": [
+          106.9331833497912,
+          -6.914709290610631
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {},
+      "geometry": {
+        "coordinates": [
+          106.9303423796797,
+          -6.91267996783867
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "Sunda Neira"
+      },
+      "geometry": {
+        "coordinates": [
+          106.93434617710818,
+          -6.9215246280252245
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "Alam Sunda Sukabumi 1"
+      },
+      "geometry": {
+        "coordinates": [
+          106.93367248044649,
+          -6.923002021354037
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+      "nama": "Alam Sunda Sukabumi 2"},
+      "geometry": {
+        "coordinates": [
+          106.93136243230953,
+          -6.922730937631044
+        ],
+        "type": "Point"
+      }
+    }
+  ]
+}
